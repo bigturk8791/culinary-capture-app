@@ -1,0 +1,24 @@
+{
+  "short_name": "CulinaryCapture",
+  "name": "CulinaryCapture",
+  "description": "An intelligent recipe book to save and organize your favorite recipes. Includes shopping list generation and the ability to back up and restore your data across devices.",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F8F5F2",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#059669"
+}
